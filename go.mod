@@ -3,7 +3,7 @@ module github.com/helviojunior/nullops
 go 1.26.0
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/charmbracelet/log v1.0.0
 	github.com/google/uuid v1.6.0
 	github.com/spf13/cobra v1.10.2
